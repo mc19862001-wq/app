@@ -37,4 +37,37 @@ function filtrarPorDificultad(array $listaMisiones, string $dificultad): array {
 function saludarAgente(string $nombre): string {
     return "Agente <strong>" . htmlspecialchars($nombre) . "</strong>, bienvenido a " . CIUDAD . ".";
 }
+/**
+ * Genera una cadena de estrellas según la dificultad.
+ * @param string $dificultad 'Fácil', 'Media' o 'Difícil'.
+ * @return string Cadena con los emojis de estrella.
+ */
+function generarEstrellas(string $dificultad): string {
+    $estrellas = 1;
+    if ($dificultad === 'Media') $estrellas = 2;
+    if ($dificultad === 'Difícil') $estrellas = 3;
+
+    $resultado = '';
+    for ($i = 0; $i < $estrellas; $i++) {
+        $resultado .= '⭐';
+    }
+    return $resultado;
+}
+/**
+ * Devuelve la misión con mayor recompensa.
+ * @param array $misiones Array de misiones.
+ * @return array|null La misión más cara, o null si no hay misiones.
+ */
+function obtenerMisionMasCara(array $misiones): ?array {
+    if (count($misiones) === 0) {
+        return null;
+    }
+    $masCara = $misiones[0];
+    foreach ($misiones as $mision) {
+        if ($mision['recompensa'] > $masCara['recompensa']) {
+            $masCara = $mision;
+        }
+    }
+    return $masCara;
+}
 ?>

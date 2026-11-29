@@ -47,7 +47,8 @@ $misiones = [
 $personajes = [
     'Michael' => 'Michael De Santa',
     'Franklin' => 'Franklin Clinton',
-    'Trevor' => 'Trevor Philips'
+    'Trevor' => 'Trevor Philips',
+    'Lamar' => 'Lamar Davis'
 ];
 
 // Array indexado de dificultades

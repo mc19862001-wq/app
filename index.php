@@ -31,7 +31,8 @@ include 'includes/header.php';
             <option value="<?php echo $clave; ?>"><?php echo $nombreCompleto; ?></option>
         <?php endforeach; ?>
     </select>
-
+    <label for="comentario">Comentario (opcional):</label>
+    <input type="text" id="comentario" name="comentario" maxlength="200" placeholder="Ej: Misión con mucho sigilo">
     <button type="submit">Asignar misión</button>
 </form>
 
