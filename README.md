@@ -1,7 +1,8 @@
+# Práctica guiada de PHP: Los Santos Online (GTA VI)
+Módulo: Implantación de Aplicaciones Web (2º ASIR)
+RA5: Generación de web usando PHP
 # Enlace al repositorio
-
-
-
+https://github.com/mc19862001-wq/app
 ## Resumen de la práctica
 
 La práctica consiste en hacer una aplicación web pequeña en PHP con la temática de GTA. El usuario escribe el nombre de un personaje, elige una dificultad y un protagonista, y la aplicación le enseña las misiones de esa dificultad, la recompensa de cada una y la recompensa total.
